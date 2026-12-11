@@ -1,0 +1,416 @@
+/* গাঢ় হলুদ ও কালো, macOS-এর মতো গোল কোণ ও নরম ছায়া */
+:root,
+[data-theme="light"] {
+  color-scheme: light;
+  --bg: #f3f1ea;
+  --surface: #ffffff;
+  --surface-2: #f7f5ee;
+  --text: #141414;
+  --muted: #6a655a;
+  --border: #e3dfd1;
+  --accent: #f6b800;
+  --accent-hover: #ffc61f;
+  --accent-ink: #111111;
+  --accent-soft: rgba(246, 184, 0, 0.2);
+  --danger: #c62828;
+  --danger-soft: rgba(198, 40, 40, 0.1);
+  --input-bg: #ffffff;
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.05), 0 10px 28px rgba(0, 0, 0, 0.06);
+  --ring: 0 0 0 4px rgba(246, 184, 0, 0.45);
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #0a0a0a;
+  --surface: #161616;
+  --surface-2: #1e1e1e;
+  --text: #f5f3ea;
+  --muted: #a39e90;
+  --border: #2b2b2b;
+  --accent: #ffc20e;
+  --accent-hover: #ffd23f;
+  --accent-ink: #111111;
+  --accent-soft: rgba(255, 194, 14, 0.16);
+  --danger: #ff7a7a;
+  --danger-soft: rgba(255, 122, 122, 0.14);
+  --input-bg: #1f1f1f;
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.6), 0 12px 32px rgba(0, 0, 0, 0.5);
+  --ring: 0 0 0 4px rgba(255, 194, 14, 0.35);
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", "Nirmala UI", "Noto Sans Bengali", "Hind Siliguri", system-ui, Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-size: 15px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1 { font-size: 28px; line-height: 1.25; margin: 0 0 4px; letter-spacing: -0.01em; }
+h2 { font-size: 18px; margin: 0 0 12px; }
+h3 { font-size: 16px; margin: 18px 0 8px; }
+p { margin: 0 0 10px; }
+a { color: var(--text); text-decoration-color: var(--accent); text-decoration-thickness: 2px; text-underline-offset: 3px; }
+a:hover { background: var(--accent-soft); }
+strong, .strong { font-weight: 650; }
+.muted { color: var(--muted); }
+.small { font-size: 12.5px; }
+.mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: 0.02em; }
+.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.hint { color: var(--muted); font-size: 13.5px; margin: 10px 0 0; }
+
+/* ---------- শীর্ষ বার (সবসময় কালো, লেখা সাদা) ---------- */
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: rgba(12, 12, 12, 0.88);
+  -webkit-backdrop-filter: saturate(180%) blur(18px);
+  backdrop-filter: saturate(180%) blur(18px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  color: #ffffff;
+}
+.topbar-inner {
+  height: 58px;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+.brand { display: flex; align-items: center; gap: 10px; }
+.brand-mark {
+  width: 30px;
+  height: 30px;
+  border-radius: 9px;
+  background: repeating-linear-gradient(-45deg, #ffc20e 0 7px, #111 7px 14px);
+  box-shadow: inset 0 0 0 2px #ffc20e;
+}
+.brand-name { font-weight: 700; letter-spacing: -0.01em; font-size: 16px; white-space: nowrap; }
+
+.topbar-right { margin-left: auto; display: flex; align-items: center; gap: 10px; }
+.branch-picker { display: flex; align-items: center; gap: 8px; font-size: 13px; color: #cfcabb; white-space: nowrap; }
+.branch-picker select {
+  height: 36px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: #1d1d1d;
+  color: #ffffff;
+  padding: 0 10px;
+  font-size: 14px;
+  max-width: 240px;
+}
+.branch-picker select:focus-visible { outline: none; box-shadow: var(--ring); }
+
+.icon-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: #1d1d1d;
+  color: #ffc20e;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+}
+.icon-btn:hover { background: #2a2a2a; }
+.icon-btn:focus-visible { outline: none; box-shadow: var(--ring); }
+
+/* ---------- পেজ ---------- */
+.app-body { display: flex; align-items: flex-start; }
+.main-col { flex: 1; min-width: 0; }
+.container { max-width: 1180px; margin: 0 auto; padding: 24px 24px 40px; }
+
+/* ---------- পাশের মেনু (sidebar) ---------- */
+.sidebar {
+  position: sticky;
+  top: 58px;
+  z-index: 15;
+  flex: 0 0 236px;
+  width: 236px;
+  height: calc(100vh - 58px);
+  background: var(--surface);
+  border-right: 1px solid var(--border);
+  transition: width 0.22s ease, flex-basis 0.22s ease;
+}
+.sidebar.collapsed { flex-basis: 72px; width: 72px; }
+.side-scroll { height: 100%; overflow-y: auto; overflow-x: hidden; padding: 14px 12px 24px; }
+.side-group + .side-group { margin-top: 14px; }
+.side-title {
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--muted);
+  padding: 8px 12px 6px;
+  white-space: nowrap;
+  overflow: hidden;
+  transition: opacity 0.15s;
+}
+.collapsed .side-title { opacity: 0; height: 10px; padding: 0; margin: 6px 6px; border-top: 1px solid var(--border); }
+.collapsed .side-group:first-child .side-title { border-top: 0; margin: 0; height: 4px; }
+.side-link {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  height: 44px;
+  padding: 0 12px;
+  margin-bottom: 2px;
+  border-radius: 14px;
+  color: var(--text);
+  text-decoration: none;
+  font-size: 14.5px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.side-link:hover { background: var(--accent-soft); }
+.side-link.active { background: var(--accent); color: #111111; box-shadow: 0 6px 16px rgba(246, 184, 0, 0.35); }
+.side-link:focus-visible { outline: none; box-shadow: var(--ring); }
+.side-ico { width: 20px; height: 20px; flex: none; display: grid; place-items: center; }
+.side-text { overflow: hidden; transition: opacity 0.15s; }
+.collapsed .side-link { padding: 0; justify-content: center; }
+.collapsed .side-text { display: none; }
+.side-toggle {
+  position: absolute;
+  top: 50%;
+  right: -13px;
+  transform: translateY(-50%);
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  box-shadow: var(--shadow);
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  padding: 0;
+}
+.side-toggle:hover { background: var(--accent); color: #111111; border-color: var(--accent); }
+.side-toggle:focus-visible { outline: none; box-shadow: var(--ring); }
+.page { display: flex; flex-direction: column; gap: 18px; }
+.footer { text-align: center; color: var(--muted); font-size: 12.5px; padding: 0 20px 28px; }
+.crumbs { color: var(--muted); font-size: 13.5px; }
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  box-shadow: var(--shadow);
+  padding: 22px;
+}
+
+.stack { display: flex; flex-direction: column; gap: 16px; }
+.stack.tight { gap: 8px; }
+.grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.row-form { display: flex; gap: 12px; align-items: flex-end; flex-wrap: wrap; }
+.toolbar { display: flex; gap: 16px; align-items: flex-end; flex-wrap: wrap; }
+.grow { flex: 1; min-width: 220px; }
+.spaced { margin-top: 16px; }
+.gap-top { margin-top: 22px; }
+
+/* ---------- ফর্ম ---------- */
+.field { display: flex; flex-direction: column; gap: 6px; font-size: 13.5px; }
+.field > span, .label-strong { color: var(--muted); font-weight: 600; font-size: 13px; }
+.label-strong { color: var(--text); }
+.field-error { color: var(--danger); font-size: 12.5px; font-style: normal; }
+
+input, select, textarea {
+  font: inherit;
+  color: var(--text);
+  background: var(--input-bg);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 0 12px;
+  height: 42px;
+  width: 100%;
+  transition: box-shadow 0.12s, border-color 0.12s;
+}
+textarea { height: auto; padding: 10px 12px; resize: vertical; }
+input::placeholder, textarea::placeholder { color: var(--muted); opacity: 0.8; }
+input:focus-visible, select:focus-visible, textarea:focus-visible {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: var(--ring);
+}
+input[type="checkbox"] { width: 18px; height: 18px; accent-color: var(--accent); padding: 0; }
+
+.static-field {
+  height: 42px;
+  display: flex;
+  align-items: center;
+  padding: 0 12px;
+  border-radius: 12px;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+}
+
+.with-btn { display: flex; gap: 8px; }
+.with-btn input { flex: 1; }
+.check { display: flex; align-items: center; gap: 8px; height: 42px; font-size: 14px; }
+.course-row { display: grid; grid-template-columns: 1fr 160px auto; gap: 10px; }
+.inline-edit { display: flex; gap: 8px; align-items: center; }
+.inline-edit input { width: 130px; height: 36px; }
+
+.course-pick { border: 1px solid var(--border); border-radius: 14px; padding: 12px 14px 14px; margin: 0; display: grid; gap: 8px; }
+.course-pick legend { padding: 0 6px; color: var(--muted); font-size: 13px; font-weight: 600; }
+.pick {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  cursor: pointer;
+  background: var(--surface-2);
+}
+.pick.on { border-color: var(--accent); background: var(--accent-soft); }
+.pick-name { flex: 1; font-weight: 600; }
+.pick-fee { color: var(--muted); font-variant-numeric: tabular-nums; }
+
+/* ---------- বোতাম ---------- */
+.btn {
+  font: inherit;
+  font-weight: 650;
+  height: 42px;
+  padding: 0 18px;
+  border-radius: 12px;
+  border: 1px solid transparent;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background 0.12s, transform 0.05s;
+}
+.btn:active:not(:disabled) { transform: scale(0.98); }
+.btn:disabled { opacity: 0.5; cursor: not-allowed; }
+.btn:focus-visible { outline: none; box-shadow: var(--ring); }
+.btn-sm { height: 34px; padding: 0 12px; font-size: 13.5px; border-radius: 10px; }
+.btn-lg { height: 48px; padding: 0 26px; font-size: 16px; border-radius: 14px; }
+.btn-primary { background: var(--accent); color: var(--accent-ink); }
+.btn-primary:hover:not(:disabled) { background: var(--accent-hover); }
+.btn-ghost { background: transparent; color: var(--text); border-color: var(--border); }
+.btn-ghost:hover:not(:disabled) { background: var(--accent-soft); border-color: var(--accent); }
+.btn-danger { background: transparent; color: var(--danger); border-color: var(--danger); }
+.btn-danger:hover:not(:disabled) { background: var(--danger-soft); }
+.btn-danger-solid { background: #c62828; color: #ffffff; }
+.btn-danger-solid:hover:not(:disabled) { background: #d83a3a; }
+.link-btn { font: inherit; background: none; border: 0; padding: 0; color: inherit; text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 2px; cursor: pointer; }
+
+/* ---------- বার্তা ---------- */
+.notice {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 11px 14px;
+  border-radius: 12px;
+  margin-top: 12px;
+  border: 1px solid;
+  font-size: 14px;
+}
+.notice-text { flex: 1; }
+.notice.error { background: var(--danger-soft); border-color: var(--danger); color: var(--danger); }
+.notice.error a { color: inherit; }
+.notice.success { background: var(--accent-soft); border-color: var(--accent); color: var(--text); }
+.notice-x { background: none; border: 0; color: inherit; font-size: 20px; line-height: 1; cursor: pointer; padding: 0 2px; }
+
+/* ---------- টেবিল ---------- */
+.table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 14px; }
+table { width: 100%; border-collapse: collapse; font-size: 14.5px; }
+th {
+  text-align: left;
+  font-size: 12.5px;
+  font-weight: 650;
+  color: var(--muted);
+  background: var(--surface-2);
+  padding: 10px 14px;
+  border-bottom: 1px solid var(--border);
+  white-space: nowrap;
+}
+th.num { text-align: right; }
+td { padding: 11px 14px; border-bottom: 1px solid var(--border); vertical-align: middle; }
+tbody tr:hover { background: var(--accent-soft); }
+tbody tr:last-child td { border-bottom: 0; }
+tfoot td { font-weight: 700; background: var(--surface-2); border-top: 1px solid var(--border); border-bottom: 0; }
+td.empty { text-align: center; color: var(--muted); padding: 26px; }
+.row-reversed td { color: var(--muted); }
+.row-reversed .num { text-decoration: line-through; }
+
+.badge {
+  display: inline-block;
+  padding: 2px 10px;
+  border-radius: 999px;
+  font-size: 12.5px;
+  font-weight: 650;
+  white-space: nowrap;
+}
+.badge-yellow { background: var(--accent); color: #111111; }
+.badge-danger { background: var(--danger-soft); color: var(--danger); border: 1px solid var(--danger); }
+
+/* ---------- পরিসংখ্যান ---------- */
+.stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 14px; }
+.stat { background: var(--surface-2); border: 1px solid var(--border); border-radius: 16px; padding: 14px 16px; }
+.stat span { display: block; color: var(--muted); font-size: 13px; }
+.stat strong { font-size: 24px; letter-spacing: -0.01em; font-variant-numeric: tabular-nums; }
+.stat-hot { background: var(--accent); border-color: var(--accent); }
+.stat-hot span { color: #3a3000; }
+.stat-hot strong { color: #111; }
+.mini-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 12px; }
+.mini-stats div { background: var(--surface-2); border: 1px solid var(--border); border-radius: 12px; padding: 10px 12px; }
+.mini-stats span { display: block; color: var(--muted); font-size: 12.5px; }
+.mini-stats strong { font-variant-numeric: tabular-nums; }
+
+.preview { border: 1px dashed var(--accent); border-radius: 16px; padding: 14px; background: var(--accent-soft); }
+.preview-title { font-weight: 650; margin-bottom: 10px; }
+
+.result-card { border-color: var(--accent); }
+.result-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; flex-wrap: wrap; margin-bottom: 12px; }
+.result-head h2 { margin: 6px 0 2px; font-size: 22px; }
+
+.receipt { margin-top: 16px; border: 2px dashed var(--accent); border-radius: 16px; padding: 14px; display: grid; gap: 12px; }
+.receipt-top { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+.receipt-no { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 22px; letter-spacing: 0.06em; background: var(--accent); color: #111; padding: 2px 12px; border-radius: 10px; }
+
+.program-block + .program-block { margin-top: 8px; }
+
+/* ---------- Modal ---------- */
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  background: rgba(0, 0, 0, 0.55);
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
+  display: grid;
+  place-items: center;
+  padding: 20px;
+}
+.modal {
+  width: min(520px, 100%);
+  background: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 22px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.45);
+  padding: 24px;
+}
+.modal-actions { display: flex; justify-content: flex-end; gap: 10px; }
+
+/* ---------- ছোট পর্দা ---------- */
+@media (max-width: 760px) {
+  .branch-picker > span { display: none; }
+  .topbar-inner { padding: 0 12px; gap: 10px; }
+  .brand-name { display: none; }
+  .container { padding: 18px 14px 32px; }
+  .grid-2, .stats { grid-template-columns: 1fr; }
+  .course-row { grid-template-columns: 1fr 110px auto; }
+  h1 { font-size: 24px; }
+}

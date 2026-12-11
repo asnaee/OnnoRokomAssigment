@@ -3,12 +3,12 @@
   "WorkspaceRootPath": "D:\\Test\\OnnoRokomAssigment\\backend\\OnnoRASSIGMENT\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{59ABA009-E5B7-4FBA-92CD-5492CA6DDB6A}|OnnoRASSIGMENT.csproj|d:\\test\\onnorokomassigment\\backend\\onnorassigment\\onnorassigment.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{59ABA009-E5B7-4FBA-92CD-5492CA6DDB6A}|OnnoRASSIGMENT.csproj|solutionrelative:onnorassigment.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{59ABA009-E5B7-4FBA-92CD-5492CA6DDB6A}|OnnoRASSIGMENT.csproj|d:\\test\\onnorokomassigment\\backend\\onnorassigment\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
       "RelativeMoniker": "D:0:0:{59ABA009-E5B7-4FBA-92CD-5492CA6DDB6A}|OnnoRASSIGMENT.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59ABA009-E5B7-4FBA-92CD-5492CA6DDB6A}|OnnoRASSIGMENT.csproj|d:\\test\\onnorokomassigment\\backend\\onnorassigment\\onnorassigment.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{59ABA009-E5B7-4FBA-92CD-5492CA6DDB6A}|OnnoRASSIGMENT.csproj|solutionrelative:onnorassigment.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
       "AbsoluteMoniker": "D:0:0:{59ABA009-E5B7-4FBA-92CD-5492CA6DDB6A}|OnnoRASSIGMENT.csproj|d:\\test\\onnorokomassigment\\backend\\onnorassigment\\modelclass\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -22,7 +22,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Bookmark",
@@ -34,8 +34,8 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "OnnoRASSIGMENT",
+              "DocumentIndex": 1,
+              "Title": "OnnoRASSIGMENT.csproj",
               "DocumentMoniker": "D:\\Test\\OnnoRokomAssigment\\backend\\OnnoRASSIGMENT\\OnnoRASSIGMENT.csproj",
               "RelativeDocumentMoniker": "OnnoRASSIGMENT.csproj",
               "ToolTip": "D:\\Test\\OnnoRokomAssigment\\backend\\OnnoRASSIGMENT\\OnnoRASSIGMENT.csproj",
@@ -47,7 +47,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "appsettings.json",
               "DocumentMoniker": "D:\\Test\\OnnoRokomAssigment\\backend\\OnnoRASSIGMENT\\appsettings.json",
               "RelativeDocumentMoniker": "appsettings.json",
