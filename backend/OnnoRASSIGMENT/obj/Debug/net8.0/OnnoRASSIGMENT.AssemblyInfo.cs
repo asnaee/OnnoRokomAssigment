@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("OnnoRASSIGMENT")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f75166d27f6450a6184500ab5f922228946476da")]
 [assembly: System.Reflection.AssemblyProductAttribute("OnnoRASSIGMENT")]
 [assembly: System.Reflection.AssemblyTitleAttribute("OnnoRASSIGMENT")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

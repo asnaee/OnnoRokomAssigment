@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\Dropshiping\\OnnorokomIT\\OnnoRASSIGMENT_001\\OnnoRASSIGMENT\\OnnoRASSIGMENT.csproj": {}
+    "D:\\Dropshiping\\OnnoRokomAssigment_2026\\backend\\OnnoRASSIGMENT\\OnnoRASSIGMENT.csproj": {}
   },
   "projects": {
-    "D:\\Dropshiping\\OnnorokomIT\\OnnoRASSIGMENT_001\\OnnoRASSIGMENT\\OnnoRASSIGMENT.csproj": {
+    "D:\\Dropshiping\\OnnoRokomAssigment_2026\\backend\\OnnoRASSIGMENT\\OnnoRASSIGMENT.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\Dropshiping\\OnnorokomIT\\OnnoRASSIGMENT_001\\OnnoRASSIGMENT\\OnnoRASSIGMENT.csproj",
+        "projectUniqueName": "D:\\Dropshiping\\OnnoRokomAssigment_2026\\backend\\OnnoRASSIGMENT\\OnnoRASSIGMENT.csproj",
         "projectName": "OnnoRASSIGMENT",
-        "projectPath": "D:\\Dropshiping\\OnnorokomIT\\OnnoRASSIGMENT_001\\OnnoRASSIGMENT\\OnnoRASSIGMENT.csproj",
+        "projectPath": "D:\\Dropshiping\\OnnoRokomAssigment_2026\\backend\\OnnoRASSIGMENT\\OnnoRASSIGMENT.csproj",
         "packagesPath": "C:\\Users\\KKD10\\.nuget\\packages\\",
-        "outputPath": "D:\\Dropshiping\\OnnorokomIT\\OnnoRASSIGMENT_001\\OnnoRASSIGMENT\\obj\\",
+        "outputPath": "D:\\Dropshiping\\OnnoRokomAssigment_2026\\backend\\OnnoRASSIGMENT\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

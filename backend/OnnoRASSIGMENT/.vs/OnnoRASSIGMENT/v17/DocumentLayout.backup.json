@@ -1,9 +1,13 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "D:\\Dropshiping\\OnnorokomIT\\OnnoRASSIGMENT_001\\OnnoRASSIGMENT\\",
+  "WorkspaceRootPath": "D:\\Dropshiping\\OnnoRokomAssigment_2026\\backend\\OnnoRASSIGMENT\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{59ABA009-E5B7-4FBA-92CD-5492CA6DDB6A}|OnnoRASSIGMENT.csproj|d:\\dropshiping\\onnorokomit\\onnorassigment_001\\onnorassigment\\modelclass\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{59ABA009-E5B7-4FBA-92CD-5492CA6DDB6A}|OnnoRASSIGMENT.csproj|d:\\dropshiping\\onnorokomassigment_2026\\backend\\onnorassigment\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{59ABA009-E5B7-4FBA-92CD-5492CA6DDB6A}|OnnoRASSIGMENT.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59ABA009-E5B7-4FBA-92CD-5492CA6DDB6A}|OnnoRASSIGMENT.csproj|d:\\dropshiping\\onnorokomassigment_2026\\backend\\onnorassigment\\modelclass\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{59ABA009-E5B7-4FBA-92CD-5492CA6DDB6A}|OnnoRASSIGMENT.csproj|solutionrelative:modelclass\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -19,10 +23,23 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Dropshiping\\OnnoRokomAssigment_2026\\backend\\OnnoRASSIGMENT\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "D:\\Dropshiping\\OnnoRokomAssigment_2026\\backend\\OnnoRASSIGMENT\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-11T09:25:07.373Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "AppDbContext.cs",
-              "DocumentMoniker": "D:\\Dropshiping\\OnnorokomIT\\OnnoRASSIGMENT_001\\OnnoRASSIGMENT\\ModelClass\\AppDbContext.cs",
+              "DocumentMoniker": "D:\\Dropshiping\\OnnoRokomAssigment_2026\\backend\\OnnoRASSIGMENT\\ModelClass\\AppDbContext.cs",
               "RelativeDocumentMoniker": "ModelClass\\AppDbContext.cs",
-              "ToolTip": "D:\\Dropshiping\\OnnorokomIT\\OnnoRASSIGMENT_001\\OnnoRASSIGMENT\\ModelClass\\AppDbContext.cs",
+              "ToolTip": "D:\\Dropshiping\\OnnoRokomAssigment_2026\\backend\\OnnoRASSIGMENT\\ModelClass\\AppDbContext.cs",
               "RelativeToolTip": "ModelClass\\AppDbContext.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",

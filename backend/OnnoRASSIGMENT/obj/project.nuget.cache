@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "GP8lv0hbPH0=",
+  "dgSpecHash": "hNwX6LppSTQ=",
   "success": true,
-  "projectFilePath": "D:\\Dropshiping\\OnnorokomIT\\OnnoRASSIGMENT_001\\OnnoRASSIGMENT\\OnnoRASSIGMENT.csproj",
+  "projectFilePath": "D:\\Dropshiping\\OnnoRokomAssigment_2026\\backend\\OnnoRASSIGMENT\\OnnoRASSIGMENT.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\KKD10\\.nuget\\packages\\efcore.namingconventions\\8.0.3\\efcore.namingconventions.8.0.3.nupkg.sha512",
     "C:\\Users\\KKD10\\.nuget\\packages\\humanizer.core\\2.14.1\\humanizer.core.2.14.1.nupkg.sha512",
