@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Dropshiping\\OnnorokomIT\\OnnoRASSIGMENT_001\\OnnoRASSIGMENT\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{59ABA009-E5B7-4FBA-92CD-5492CA6DDB6A}|OnnoRASSIGMENT.csproj|d:\\dropshiping\\onnorokomit\\onnorassigment_001\\onnorassigment\\modelclass\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59ABA009-E5B7-4FBA-92CD-5492CA6DDB6A}|OnnoRASSIGMENT.csproj|solutionrelative:modelclass\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\Dropshiping\\OnnorokomIT\\OnnoRASSIGMENT_001\\OnnoRASSIGMENT\\ModelClass\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "ModelClass\\AppDbContext.cs",
+              "ToolTip": "D:\\Dropshiping\\OnnorokomIT\\OnnoRASSIGMENT_001\\OnnoRASSIGMENT\\ModelClass\\AppDbContext.cs",
+              "RelativeToolTip": "ModelClass\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T06:30:06.536Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
