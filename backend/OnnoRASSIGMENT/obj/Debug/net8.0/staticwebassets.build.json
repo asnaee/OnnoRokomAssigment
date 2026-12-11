@@ -1,11 +1,1 @@
-{
-  "Version": 1,
-  "Hash": "md0dgBmL0FOE5UBBi5NlOr4HpXuJ+kIOe88jFPO3+Qc=",
-  "Source": "OnnoRASSIGMENT",
-  "BasePath": "_content/OnnoRASSIGMENT",
-  "Mode": "Default",
-  "ManifestType": "Build",
-  "ReferencedProjectsConfiguration": [],
-  "DiscoveryPatterns": [],
-  "Assets": []
-}
+{"Version":1,"Hash":"YjWh3U3XMCIi8VI+ODjI7xCWtaqNcP43mGnZwwVnThU=","Source":"OnnoRASSIGMENT","BasePath":"/","Mode":"Root","ManifestType":"Build","ReferencedProjectsConfiguration":[],"DiscoveryPatterns":[],"Assets":[],"Endpoints":[]}
